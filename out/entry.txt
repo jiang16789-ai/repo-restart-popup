@@ -1,0 +1,1 @@
+Restart Required to Install Updates. You finally found the bug. We found a font. Closing: your debugger, the stack trace, and the 12 tabs that explain it. Save what you can; we'll take the rest.
